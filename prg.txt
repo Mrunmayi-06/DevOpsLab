@@ -1,0 +1,9 @@
+COE College of Engineering, Pune (CCOEW)
+
+Subject: DevOps Lab 1
+
+Experiment: Version Control System using Git
+
+Objective: To understand and perform basic Git operations such as initialization, adding files, committing changes, checking repository status, pushing and pulling modifications.
+
+Git is a distributed version control system used to track changes in source code and collaborate with other developers.
